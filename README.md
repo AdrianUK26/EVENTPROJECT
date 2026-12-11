@@ -20,22 +20,13 @@
           <a href="Drinks.html">Events</a>
         </li>
         <li>
-          <a href="Pizzas.html">Contact</a>
+          <a href=""></a>
         </li>
         <li>
-          <a href="Desserts.html">Desserts</a>
+          <a href=""></a>
         </li>
         <li>
           <a href="contact.html">contact</a>
-        </li>
-        <li>
-          <a href="Offers.html">Offers</a>
-        </li>
-        <li>
-          <a href="Sauces.html">Sauces</a>
-        </li>
-        <li>
-          <a href="Side Orders.html">Side Orders</a>
         </li>
       </ul>
     </nav>
