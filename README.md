@@ -1,6 +1,5 @@
 # EVENTPROJECT
 <!DOCTYPE html>
-<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -23,7 +22,7 @@
           <a href="catagories.html">catagories</a>
         </li>
         <li>
-          <a href="">g</a>
+          <a href="Location.html">Location</a>
         </li>
         <li>
           <a href="contact.html">contact</a>
