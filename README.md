@@ -17,10 +17,10 @@
           <a href="index.html">Home</a>
         </li>
         <li>
-          <a href="Drinks.html">Events</a>
+          <a href="Event.html">Events</a>
         </li>
         <li>
-          <a href=""></a>
+          <a href="catagories.html">catagories</a>
         </li>
         <li>
           <a href=""></a>
